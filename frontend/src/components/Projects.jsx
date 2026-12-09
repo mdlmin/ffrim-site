@@ -2,41 +2,42 @@ import { motion } from "framer-motion";
 import { Building2, GraduationCap, Landmark, LayoutGrid, School, MonitorPlay } from "lucide-react";
 import { useLang } from "../lib/i18n";
 import { Reveal, SectionHead } from "./Reveal";
+import { imagePath } from "../lib/assetPath";
 
 const L = (fr, ar, en) => ({ fr, ar, en });
 
 const PROJECTS = [
-  { icon: Building2, img: "/img/photo-president.jpg", big: true, tag: L("Infrastructures · FIFA Forward", "البنية التحتية · فيفا فوروارد", "Infrastructure · FIFA Forward"),
+  { icon: Building2, img: imagePath("photo-president.jpg"), big: true, tag: L("Infrastructures · FIFA Forward", "البنية التحتية · فيفا فوروارد", "Infrastructure · FIFA Forward"),
     title: L("Extension du Stade Cheikha Ould Boïdiya", "توسعة ملعب الشيخة ولد بيديه", "Cheikha Ould Boïdiya Stadium expansion"),
     text: L("Rénovation et agrandissement du stade de Nouakchott pour doubler sa capacité de 8 000 à 16 000 places : nouvelles tribunes, vestiaires modernisés et espaces médias aux normes FIFA.",
       "تجديد وتوسعة ملعب نواكشوط لمضاعفة طاقته الاستيعابية من 8000 إلى 16000 مقعد: مدرجات جديدة وغرف ملابس حديثة وفضاءات إعلامية وفق معايير الفيفا.",
       "Renovating and expanding the Nouakchott stadium to double capacity from 8,000 to 16,000: new stands, modern dressing rooms and media areas to FIFA standards."),
     stat: "16 000" },
-  { icon: GraduationCap, img: "/img/uploads/photo-selection-2022.webp", tag: L("Jeunes talents", "المواهب الشابة", "Young talent"),
+  { icon: GraduationCap, img: imagePath("uploads/photo-selection-2022.webp"), tag: L("Jeunes talents", "المواهب الشابة", "Young talent"),
     title: L("FIFA Talent Academy Mauritanie", "أكاديمية فيفا للمواهب – موريتانيا", "FIFA Talent Academy Mauritania"),
     text: L("Lancée le 25 février 2025, première FIFA Talent Academy ouverte en Afrique : détection, formation et scolarité des jeunes, avec hébergement et centre médico-sportif.",
       "انطلقت في 25 فبراير 2025، وهي أول أكاديمية فيفا للمواهب في إفريقيا: اكتشاف وتكوين وتمدرس الشباب مع إيواء ومركز طبي رياضي.",
       "Launched on 25 February 2025, the first FIFA Talent Academy in Africa: scouting, training and schooling, with lodging and a sports-medicine centre."),
     stat: "2025" },
-  { icon: Landmark, img: "/img/a266.jpg", tag: L("Siège fédéral", "مقر الاتحاد", "Headquarters"),
+  { icon: Landmark, img: imagePath("a266.jpg"), tag: L("Siège fédéral", "مقر الاتحاد", "Headquarters"),
     title: L("Modernisation du siège de la FFRIM", "تحديث مقر الاتحاد", "FFRIM headquarters upgrade"),
     text: L("Bloc administratif agrandi, centre de production FFRIM TV, restaurant, boutique et mosquée au siège de Nouakchott.",
       "توسيع المبنى الإداري ومركز إنتاج FFRIM TV ومطعم ومتجر ومسجد في مقر نواكشوط.",
       "Enlarged administrative block, FFRIM TV broadcast centre, restaurant, shop and mosque at the Nouakchott headquarters."),
     stat: "TV" },
-  { icon: LayoutGrid, img: "/img/ig-DgalrJsIcOL.jpg", tag: L("Régions", "الجهات", "Regions"),
+  { icon: LayoutGrid, img: imagePath("ig-DgalrJsIcOL.jpg"), tag: L("Régions", "الجهات", "Regions"),
     title: L("Pelouse synthétique à Nouadhibou", "عشب اصطناعي في نواذيبو", "Synthetic pitch in Nouadhibou"),
     text: L("Installation d’une nouvelle pelouse synthétique au Stade municipal de Nouadhibou grâce au programme FIFA Forward.",
       "تركيب عشب اصطناعي جديد في الملعب البلدي بنواذيبو بفضل برنامج فيفا فوروارد.",
       "A new synthetic pitch at Nouadhibou Municipal Stadium, funded through FIFA Forward."),
     stat: "NDB" },
-  { icon: School, img: "/img/ig-DgiTwZEFZc-.jpg", tag: L("Éducation", "التعليم", "Education"),
+  { icon: School, img: imagePath("ig-DgiTwZEFZc-.jpg"), tag: L("Éducation", "التعليم", "Education"),
     title: L("Football for Schools", "كرة القدم في المدارس", "Football for Schools"),
     text: L("Premier pays africain à lancer le programme FIFA Football for Schools (mars 2022) pour amener le football dans les écoles.",
       "أول بلد إفريقي يطلق برنامج فيفا لكرة القدم في المدارس (مارس 2022).",
       "The first African country to launch FIFA Football for Schools (March 2022), bringing football into classrooms."),
     stat: "2022" },
-  { icon: MonitorPlay, img: "/img/n-fcn2.jpg", tag: L("Formation", "التكوين", "Training"),
+  { icon: MonitorPlay, img: imagePath("n-fcn2.jpg"), tag: L("Formation", "التكوين", "Training"),
     title: L("Éducation numérique FIFA Foundation", "برنامج التعليم الرقمي لمؤسسة فيفا", "FIFA Foundation Digital Education"),
     text: L("Déploiement du programme d’éducation numérique de la FIFA Foundation au service des jeunes et des éducateurs.",
       "تنفيذ برنامج التعليم الرقمي لمؤسسة فيفا لفائدة الشباب والمؤطرين.",

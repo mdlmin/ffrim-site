@@ -10,6 +10,7 @@ import { Media } from "../components/Media";
 import { TechDirection } from "../components/TechDirection";
 import { EditorialMarquee, Partners } from "../components/Partners";
 import { STATIC_NEWS, STATIC_MATCHES, STATIC_STANDINGS } from "../data/static";
+import { imagePath } from "../lib/assetPath";
 
 export default function Home() {
   const [news, setNews] = useState([]);
@@ -31,7 +32,7 @@ export default function Home() {
         ar: "مرحبا بكم في الموقع الرسمي الجديد للاتحاد الموريتاني لكرة القدم.",
         en: "Welcome to the new official website of the Football Federation of the Islamic Republic of Mauritania.",
       },
-      photo: "/img/photo-president.jpg",
+      photo: imagePath("photo-president.jpg"),
     });
     api.get("/news?limit=12").then((r) => { const d = asList(r); if (d.length) setNews(d); }).catch(() => {});
     api.get("/matches?status=upcoming").then((r) => { const d = asList(r); if (d.length) setUpcoming(d); }).catch(() => {});

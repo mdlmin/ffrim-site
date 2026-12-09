@@ -2,6 +2,8 @@
 
 Site web multilingue dédié à l’actualité du football mauritanien, aux Mourabitounes et aux compétitions nationales.
 
+**Site en ligne :** https://mdlmin.github.io/ffrim-site/
+
 ## Fonctionnalités
 
 - Interface en français, arabe et anglais

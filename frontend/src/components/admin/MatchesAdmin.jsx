@@ -5,8 +5,9 @@ import { Input } from "../ui/input";
 import { Dialog, DialogContent, DialogTitle } from "../ui/dialog";
 import { api, formatApiError } from "../../lib/api";
 import { Field } from "./Fields";
+import { imagePath } from "../../lib/assetPath";
 
-const EMPTY = { home: "Mauritanie", away: "", home_logo: "/img/t-mau.png", away_logo: "", home_score: null, away_score: null, date: new Date().toISOString().slice(0, 10), time: "", competition: "", venue: "", status: "upcoming" };
+const EMPTY = { home: "Mauritanie", away: "", home_logo: imagePath("t-mau.png"), away_logo: "", home_score: null, away_score: null, date: new Date().toISOString().slice(0, 10), time: "", competition: "", venue: "", status: "upcoming" };
 const num = (v) => (v === "" || v == null ? null : Number(v));
 
 export const MatchesAdmin = ({ items, reload }) => {

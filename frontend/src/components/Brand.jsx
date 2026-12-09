@@ -1,5 +1,7 @@
+import { imagePath } from "../lib/assetPath";
+
 export const Crest = ({ className = "h-12 w-auto" }) => (
-  <img src="/img/logo.png" alt="FFRIM" className={className} data-testid="ffrim-crest" />
+  <img src={imagePath("logo.png")} alt="FFRIM" className={className} data-testid="ffrim-crest" />
 );
 
 const PATHS = {

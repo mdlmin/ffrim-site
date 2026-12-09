@@ -3,6 +3,7 @@ import { MapPin } from "lucide-react";
 import { useLang } from "../lib/i18n";
 import { SOCIALS } from "../data/static";
 import { Crest, SocialIcon } from "./Brand";
+import { assetPath } from "../lib/assetPath";
 
 export const Footer = () => {
   const { t } = useLang();
@@ -19,7 +20,7 @@ export const Footer = () => {
         </div>
         <div className="grid grid-cols-2 gap-8 lg:col-span-4">
           {[["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/#classements", t.nav.standings], ["/#mediatheque", t.nav.media], ["/#dtn", t.nav.dtn], ["/#documents", t.nav.docs]].map(([h, l]) => (
-            <a key={h} href={h} className="text-sm text-white/80 transition-colors hover:text-[var(--gold)]">{l}</a>
+            <a key={h} href={assetPath(h)} className="text-sm text-white/80 transition-colors hover:text-[var(--gold)]">{l}</a>
           ))}
         </div>
         <div className="lg:col-span-3">

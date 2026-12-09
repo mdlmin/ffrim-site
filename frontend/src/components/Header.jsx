@@ -4,6 +4,7 @@ import { Menu, X } from "lucide-react";
 import { useLang } from "../lib/i18n";
 import { SOCIALS } from "../data/static";
 import { Crest, SocialIcon } from "./Brand";
+import { assetPath } from "../lib/assetPath";
 
 const LANGS = [["fr", "FR"], ["ar", "ع"], ["en", "EN"]];
 
@@ -50,7 +51,7 @@ export const Header = () => {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  const items = [["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/#classements", t.nav.standings], ["/#projets", t.projNav], ["/#mediatheque", t.nav.media], ["/actualites", t.seeAll + " · " + t.nav.news]];
+  const items = [["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/#classements", t.nav.standings], ["/#projets", t.projNav], ["/#mediatheque", t.nav.media], ["/actualites", t.seeAll + " · " + t.nav.news]].map(([href, label]) => [assetPath(href), label]);
   return (
     <header className="sticky top-0 z-50" data-testid="site-header">
       <TopBar />
