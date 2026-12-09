@@ -1,6 +1,6 @@
-# Déployer le site chez un autre hébergeur
+# Installer et déployer le site
 
-Cette configuration permet de faire tourner le site, son API et sa base de données sur un serveur Linux avec Docker Compose. GitHub Pages reste indépendant et peut continuer à servir de vitrine.
+Cette livraison contient le site, son API, les données initiales, les photos et la configuration de déploiement. Docker Compose construit les images et installe les dépendances nécessaires sur le serveur.
 
 ## Prérequis
 
@@ -10,7 +10,7 @@ Cette configuration permet de faire tourner le site, son API et sa base de donn�
 
 ## Installation
 
-1. Copier le projet sur le serveur, ou le cloner depuis le dépôt Git.
+1. Décompresser le dossier de livraison sur le serveur.
 2. À la racine du projet, créer la configuration du domaine :
 
    ```sh
@@ -31,7 +31,7 @@ Cette configuration permet de faire tourner le site, son API et sa base de donn�
    openssl rand -hex 32
    ```
 
-   Ne jamais publier ces fichiers `.env` dans Git ni les envoyer dans une archive publique.
+   Garder ces fichiers privés et ne pas les envoyer dans une archive publique.
 
 4. Construire et démarrer les services :
 
@@ -44,9 +44,9 @@ Cette configuration permet de faire tourner le site, son API et sa base de donn�
 
 5. Ouvrir le domaine, puis accéder à `/admin/login` pour se connecter avec l’adresse e-mail et le mot de passe configurés à l’étape 3.
 
-## Mise à jour
+## Mettre à jour le site
 
-Après avoir récupéré les changements du dépôt :
+Après avoir remplacé les fichiers par une nouvelle livraison :
 
 ```sh
 docker compose up -d --build
@@ -56,8 +56,7 @@ Ne pas supprimer les volumes Docker lors d’une mise à jour : le volume `mongo
 
 ## Configuration et sécurité
 
-- `backend/.env` et `.env` sont ignorés par Git; seuls leurs exemples sont versionnés.
-- Les identifiants d’administration ne sont pas inclus dans le dépôt ou l’archive de remise. Le nouveau propriétaire doit définir ses propres identifiants.
+- Les fichiers `.env` contiennent les secrets d’installation et ne doivent pas être partagés.
+- L’archive ne contient aucun identifiant d’administration. Le propriétaire doit définir ses propres identifiants.
 - MongoDB n’est pas publié directement sur Internet; seuls les services du projet peuvent y accéder.
 - Les sauvegardes de la base doivent être conservées séparément du serveur.
-- Le site GitHub Pages existant n’est pas remplacé par cette configuration. Le propriétaire peut continuer à l’utiliser comme aperçu pendant la migration.
