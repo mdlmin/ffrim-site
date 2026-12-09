@@ -47,3 +47,7 @@ uvicorn server:app --host 0.0.0.0 --port 8001 --reload
 ```
 
 Ne publiez jamais les fichiers `.env` ou les identifiants d’administration.
+
+## Déploiement chez un hébergeur
+
+Pour déployer le site complet (frontend, API, MongoDB et HTTPS) sur un serveur avec Docker Compose, suivez le guide [DEPLOIEMENT.md](./DEPLOIEMENT.md). La publication GitHub Pages reste indépendante.

@@ -6,4 +6,5 @@ backend/.venv/
 **/.env
 **/.env.*
 !**/.env.example
+!**/.env.docker.example
 ACCES-ADMIN.txt
