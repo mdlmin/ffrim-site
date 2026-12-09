@@ -1,0 +1,146 @@
+[
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a44"
+  },
+  "home": "Centrafrique",
+  "away": "Mauritanie",
+  "home_logo": "/img/t-caf.png",
+  "away_logo": "/img/t-mau.png",
+  "home_score": null,
+  "away_score": null,
+  "date": "2027-03-24",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "",
+  "status": "upcoming"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a45"
+  },
+  "home": "Mauritanie",
+  "away": "Bénin",
+  "home_logo": "/img/t-mau.png",
+  "away_logo": "/img/t-ben.png",
+  "home_score": null,
+  "away_score": null,
+  "date": "2027-03-28",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "",
+  "status": "upcoming"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a46"
+  },
+  "home": "Mauritanie",
+  "away": "Burkina Faso",
+  "home_logo": "/img/t-mau.png",
+  "away_logo": "/img/t-bfa.png",
+  "home_score": 1,
+  "away_score": 3,
+  "date": "2026-11-17",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "Stade olympique, Nouakchott",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a47"
+  },
+  "home": "Burkina Faso",
+  "away": "Mauritanie",
+  "home_logo": "/img/t-bfa.png",
+  "away_logo": "/img/t-mau.png",
+  "home_score": 1,
+  "away_score": 0,
+  "date": "2026-11-13",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "Stade du 4-Août, Ouagadougou",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a48"
+  },
+  "home": "Bénin",
+  "away": "Mauritanie",
+  "home_logo": "/img/t-ben.png",
+  "away_logo": "/img/t-mau.png",
+  "home_score": 2,
+  "away_score": 1,
+  "date": "2026-09-29",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "Stade Alassane Ouattara, Abidjan",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a49"
+  },
+  "home": "Mauritanie",
+  "away": "Centrafrique",
+  "home_logo": "/img/t-mau.png",
+  "away_logo": "/img/t-caf.png",
+  "home_score": 3,
+  "away_score": 1,
+  "date": "2026-09-24",
+  "time": "",
+  "competition": "Q CAN 2027",
+  "venue": "Stade Larbi Zaouli, Casablanca",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a4a"
+  },
+  "home": "Mauritanie",
+  "away": "Niger",
+  "home_logo": "/img/t-mau.png",
+  "away_logo": "/img/t-ner.png",
+  "home_score": 1,
+  "away_score": 0,
+  "date": "2026-06-08",
+  "time": "",
+  "competition": "Match amical",
+  "venue": "Stade Père Jégo, Casablanca",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a4b"
+  },
+  "home": "Angola",
+  "away": "Mauritanie",
+  "home_logo": "/img/t-ang.png",
+  "away_logo": "/img/t-mau.png",
+  "home_score": 1,
+  "away_score": 1,
+  "date": "2026-06-05",
+  "time": "",
+  "competition": "Match amical",
+  "venue": "Stade Larbi Zaouli, Casablanca",
+  "status": "finished"
+ },
+ {
+  "_id": {
+   "$oid": "6b1739afba56a1ff74e13a4c"
+  },
+  "home": "Argentine",
+  "away": "Mauritanie",
+  "home_logo": "/img/t-arg.png",
+  "away_logo": "/img/t-mau.png",
+  "home_score": 2,
+  "away_score": 1,
+  "date": "2026-03-27",
+  "time": "",
+  "competition": "Match amical",
+  "venue": "La Bombonera, Buenos Aires",
+  "status": "finished"
+ }
+]

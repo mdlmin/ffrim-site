@@ -1,0 +1,24 @@
+[
+ {
+  "_id": {
+   "$oid": "6b173134fe9d314c371756f6"
+  },
+  "key": "president",
+  "name": {
+   "fr": "M. Ahmed Yahya",
+   "ar": "السيد أحمد يحيى",
+   "en": "Mr. Ahmed Yahya"
+  },
+  "role": {
+   "fr": "Président de la Fédération de Football de la Mauritanie",
+   "ar": "رئيس الاتحاد الموريتاني لكرة القدم",
+   "en": "President of the Mauritanian Football Federation"
+  },
+  "message": {
+   "fr": "Chers amis du football mauritanien,\n\nBienvenue sur le nouveau site officiel de la Fédération de Football de la République Islamique de Mauritanie. Ce portail est le vôtre : il vous permettra de suivre au plus près l’actualité des Mourabitounes, de nos sélections de jeunes, du football féminin, de la Super D1 et de toutes nos compétitions nationales.\n\nNotre ambition reste intacte : bâtir un football mauritanien moderne, structuré et compétitif, qui s’appuie sur la formation de nos jeunes talents, le développement de nos clubs, de nos entraîneurs et de nos arbitres. Les résultats se construisent dans la durée, avec rigueur, travail et unité.\n\nJe remercie nos supporters pour leur fidélité, nos partenaires pour leur confiance, et tous les acteurs du football qui, chaque jour, font vivre notre passion commune. Ensemble, derrière nos couleurs, nous continuerons d’écrire l’histoire du football mauritanien.",
+   "ar": "أصدقاء كرة القدم الموريتانية الأعزاء،\n\nمرحبا بكم في الموقع الرسمي الجديد للاتحاد الموريتاني لكرة القدم. هذه البوابة بوابتكم، ستمكنكم من متابعة أخبار المرابطون ومنتخبات الفئات السنية وكرة القدم النسوية والدوري الممتاز وجميع مسابقاتنا الوطنية عن قرب.\n\nيبقى طموحنا ثابتا: بناء كرة قدم موريتانية حديثة ومنظمة وتنافسية، ترتكز على تكوين المواهب الشابة وتطوير أنديتنا ومدربينا وحكامنا. فالنتائج تبنى على المدى الطويل بالصرامة والعمل والوحدة.\n\nأشكر جماهيرنا على وفائها، وشركاءنا على ثقتهم، وكل الفاعلين الذين يحيون شغفنا المشترك كل يوم. معا، خلف ألواننا، سنواصل كتابة تاريخ كرة القدم الموريتانية.",
+   "en": "Dear friends of Mauritanian football,\n\nWelcome to the new official website of the Football Federation of the Islamic Republic of Mauritania. This portal is yours: follow the Mourabitounes, our youth national teams, women’s football, the Super D1 and all our national competitions up close.\n\nOur ambition is unchanged: to build modern, well-structured and competitive Mauritanian football, grounded in developing young talent and strengthening our clubs, coaches and referees. Results are built over time, through rigour, hard work and unity.\n\nI thank our supporters for their loyalty, our partners for their trust, and everyone who brings our shared passion to life every day. Together, behind our colours, we will keep writing the story of Mauritanian football."
+  },
+  "photo": "https://customer-assets-jt897jd0.emergentagent.net/job_foot-mauritanie--61p6p3ko/artifacts/f17ceecd1ff7d10d_PHOTO-2026-12-07-23-14-40.jpg"
+ }
+]

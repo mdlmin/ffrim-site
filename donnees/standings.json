@@ -1,0 +1,150 @@
+[
+ {
+  "_id": {
+   "$oid": "6b17f617fb4d696291788a37"
+  },
+  "key": "superd1",
+  "order": 1,
+  "name": "Super D1 2026-27",
+  "logo": "/img/superd1.png",
+  "rows": [
+   {
+    "team": "ASC Police",
+    "logo": "/img/t-police.png",
+    "pts": 17,
+    "played": null,
+    "diff": 8
+   },
+   {
+    "team": "AS Pompier",
+    "logo": "/img/t-pompiers.png",
+    "pts": 17,
+    "played": null,
+    "diff": 7
+   },
+   {
+    "team": "FC Nzidane Atar",
+    "logo": "/img/t-nzidane.png",
+    "pts": 13,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "ASC Gendrim",
+    "logo": "https://customer-assets-jt897jd0.emergentagent.net/job_foot-mauritanie--61p6p3ko/artifacts/24241c62592a5016_IMG_9975.JPG",
+    "pts": 11,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "Nouakchott King’s",
+    "logo": "/img/t-kings.png",
+    "pts": 10,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "AS Douanes",
+    "logo": "/img/t-douanes.png",
+    "pts": 9,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "FC Nouadhibou",
+    "logo": "/img/t-nouadhibou.png",
+    "pts": 9,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "Chemal FC",
+    "logo": "/img/t-chemal.png",
+    "pts": 9,
+    "played": 7,
+    "diff": null
+   },
+   {
+    "team": "FC Tevragh Zeina",
+    "logo": "/img/t-tevragh.png",
+    "pts": 8,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "ASC SNIM",
+    "logo": "/img/t-snim.png",
+    "pts": 6,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "Nouakchott Académie",
+    "logo": "/img/t-nktt.png",
+    "pts": 6,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "Kaédi FC",
+    "logo": "/img/t-kaedi.png",
+    "pts": 5,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "AS Kedia de Zouérate",
+    "logo": "/img/t-kedia.png",
+    "pts": 5,
+    "played": null,
+    "diff": null
+   },
+   {
+    "team": "AS Armée",
+    "logo": "/img/t-armee.png",
+    "pts": 3,
+    "played": 8,
+    "diff": null
+   }
+  ]
+ },
+ {
+  "_id": {
+   "$oid": "6b17f617fb4d696291788a38"
+  },
+  "key": "can2027",
+  "order": 2,
+  "name": "Q CAN 2027 · Groupe F",
+  "logo": "/img/can2027.png",
+  "rows": [
+   {
+    "team": "Bénin",
+    "logo": "/img/t-ben.png",
+    "pts": 10,
+    "played": 4,
+    "diff": 5
+   },
+   {
+    "team": "Burkina Faso",
+    "logo": "/img/t-bfa.png",
+    "pts": 10,
+    "played": 4,
+    "diff": 4
+   },
+   {
+    "team": "Mauritanie",
+    "logo": "/img/t-mau.png",
+    "pts": 3,
+    "played": 4,
+    "diff": -2
+   },
+   {
+    "team": "Centrafrique",
+    "logo": "/img/t-caf.png",
+    "pts": 0,
+    "played": 4,
+    "diff": -7
+   }
+  ]
+ }
+]

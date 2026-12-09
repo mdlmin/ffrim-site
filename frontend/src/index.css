@@ -1,0 +1,90 @@
+@import url("https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Cairo:wght@400;600;700;900&family=IBM+Plex+Mono:wght@500&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --ink: #070b09;
+    --ink-2: #0d1410;
+    --ink-3: #142019;
+    --green: #008751;
+    --green-hi: #12b26f;
+    --gold: #ffc72c;
+    --red: #d01c24;
+    --bone: #f3f5f4;
+    --mist: #a3b2aa;
+    --line: rgba(255, 255, 255, 0.09);
+}
+
+@layer base {
+    :root {
+        --background: 150 22% 4%;
+        --foreground: 150 8% 96%;
+        --card: 150 22% 7%;
+        --card-foreground: 150 8% 96%;
+        --popover: 150 22% 7%;
+        --popover-foreground: 150 8% 96%;
+        --primary: 156 100% 26%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 150 18% 12%;
+        --secondary-foreground: 150 8% 96%;
+        --muted: 150 18% 12%;
+        --muted-foreground: 148 9% 67%;
+        --accent: 44 100% 59%;
+        --accent-foreground: 150 22% 4%;
+        --destructive: 358 76% 46%;
+        --destructive-foreground: 0 0% 98%;
+        --border: 150 12% 16%;
+        --input: 150 12% 18%;
+        --ring: 44 100% 59%;
+        --radius: 0.25rem;
+    }
+    * { @apply border-border; }
+    html { background: var(--ink); }
+    body {
+        margin: 0;
+        background: var(--ink);
+        color: var(--bone);
+        font-family: "IBM Plex Sans", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+    }
+    html[lang="ar"] body, html[lang="ar"] .font-display { font-family: "Cairo", sans-serif !important; }
+    ::selection { background: var(--gold); color: var(--ink); }
+}
+
+.font-display { font-family: "Cabinet Grotesk", sans-serif; }
+.font-mono-x { font-family: "IBM Plex Mono", monospace; }
+
+.grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.07;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.text-outline {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 199, 44, 0.35);
+}
+
+.flag-rule {
+    height: 4px;
+    background: linear-gradient(90deg, var(--red) 0 18%, var(--green) 18% 82%, var(--red) 82% 100%);
+}
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee-track { animation: marquee 60s linear infinite; width: max-content; }
+.marquee-track.fast { animation-duration: 38s; }
+.marquee-wrap:hover .marquee-track { animation-play-state: paused; }
+
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none { scrollbar-width: none; }
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track { animation: none; }
+}
