@@ -1,4 +1,5 @@
 import { imagePath } from "../lib/assetPath";
+import newsData from "./news.json";
 
 export const SOCIALS = [
   { key: "facebook", href: "https://www.facebook.com/ffrim/" },
@@ -36,38 +37,10 @@ export const LINKS = [
   { name: "UFOA-A", href: "https://www.ufoa-a.org/" },
 ];
 
-export const STATIC_NEWS = [
-  {
-    id: "super-d1-j8",
-    title: { fr: "Super D1 : l’ASC Police conserve la tête malgré sa défaite", ar: "الدوري الممتاز: الشرطة تواصل الصدارة رغم الخسارة", en: "Super D1: ASC Police stay top despite defeat" },
-    excerpt: { fr: "Malgré sa première défaite face à Nouakchott King’s, l’ASC Police reste leader avec 17 points.", ar: "رغم خسارتها الأولى أمام كينغز، يبقى نادي الشرطة في الصدارة برصيد 17 نقطة.", en: "Despite their first defeat to Nouakchott King’s, ASC Police remain top on 17 points." },
-    body: { fr: "La huitième journée a redistribué certaines cartes sans changement en tête du championnat.", ar: "أعادت الجولة الثامنة ترتيب بعض المراكز دون تغيير في الصدارة.", en: "Matchday eight reshuffled the table without changing the championship leader." },
-    category: { fr: "Super D1", ar: "الدوري الممتاز", en: "Super D1" },
-    image: imagePath("n-superd1.jpg"),
-    date: "2026-12-06",
-    featured: true,
-  },
-  {
-    id: "esperance-nouadhibou",
-    title: { fr: "L’Espérance de Tunis s’impose 3-1 face au FC Nouadhibou", ar: "الترجي التونسي يفوز على نواذيبو 3-1", en: "Espérance de Tunis beat FC Nouadhibou 3-1" },
-    excerpt: { fr: "Le FC Nouadhibou s’incline face à l’Espérance de Tunis lors de la Ligue des champions CAF.", ar: "يخسر نادي نواذيبو أمام الترجي التونسي في دوري أبطال إفريقيا.", en: "FC Nouadhibou lose to Espérance de Tunis in the CAF Champions League." },
-    body: { fr: "L’Espérance sportive de Tunis a battu le FC Nouadhibou (3-1) au stade olympique de Nouakchott.", ar: "فاز الترجي الرياضي التونسي على نادي نواذيبو 3-1 بالملعب الأولمبي بنواكشوط.", en: "Espérance Sportive de Tunis beat FC Nouadhibou 3-1 at Nouakchott Olympic Stadium." },
-    category: { fr: "Compétitions CAF", ar: "مسابقات الكاف", en: "CAF competitions" },
-    image: imagePath("n-fcn2.jpg"),
-    date: "2026-12-06",
-    featured: true,
-  },
-  {
-    id: "belkheir-top-scorer",
-    title: { fr: "Cheikh Belkheir sacré meilleur buteur de la CAN Beach Soccer", ar: "الشيخ بلخير هدافا لكأس أمم إفريقيا للكرة الشاطئية", en: "Cheikh Belkheir finishes as beach soccer AFCON top scorer" },
-    excerpt: { fr: "Le joueur mauritanien termine en tête du classement des buteurs avec 13 réalisations.", ar: "يتصدر اللاعب الموريتاني ترتيب الهدافين بـ13 هدفا.", en: "The Mauritanian player finishes top of the scoring chart with 13 goals." },
-    body: { fr: "Cheikh Belkheir remporte le Soulier d’or de la CAN Beach Soccer 2026 disputée au Sénégal.", ar: "يحصد الشيخ بلخير الحذاء الذهبي لكأس أمم إفريقيا للكرة الشاطئية 2026 في السنغال.", en: "Cheikh Belkheir wins the Golden Boot at the 2026 Beach Soccer AFCON in Senegal." },
-    category: { fr: "Beach soccer", ar: "كرة القدم الشاطئية", en: "Beach soccer" },
-    image: imagePath("n-belkheir.jpg"),
-    date: "2026-12-07",
-    featured: true,
-  },
-];
+export const STATIC_NEWS = newsData.map((item) => ({
+  ...item,
+  image: imagePath(item.image),
+}));
 
 export const STATIC_MATCHES = [
   { id: "match-1", home: "Mauritanie", away: "Centrafrique", home_logo: imagePath("t-mau.png"), away_logo: imagePath("t-caf.png"), home_score: null, away_score: null, date: "2027-03-24", time: "", competition: "Q CAN 2027", venue: "", status: "upcoming" },

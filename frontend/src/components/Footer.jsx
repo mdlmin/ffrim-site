@@ -26,7 +26,7 @@ export const Footer = () => {
         </div>
         <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-center gap-8 border-t border-white/10 px-5 py-8 md:px-6" aria-label="Institutions partenaires">
           {[
-            { name: "Ministère de la Jeunesse et des Sports", logo: "mjs.png", href: "http://mjs.mr/fr/" },
+            { name: "Ministère de la Jeunesse et des Sports", logo: "mjs.png", href: "https://primature.gov.mr/fr/lien-utiles" },
             { name: "FIFA", logo: "fifa.png", href: "https://fr.fifa.com/" },
             { name: "CAF", logo: "caf.png", href: "https://www.cafonline.com/" },
           ].map((partner) => (

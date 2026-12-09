@@ -4,15 +4,24 @@ import { motion } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
 import { api } from "../lib/api";
 import { useLang } from "../lib/i18n";
+import { STATIC_NEWS } from "../data/static";
 
 export default function Article() {
   const { id } = useParams();
   const { t, pick, fmtDate } = useLang();
-  const [n, setN] = useState(null);
+  const [n, setN] = useState(() => STATIC_NEWS.find((article) => article.id === id) ?? null);
   const [err, setErr] = useState(false);
   useEffect(() => {
     window.scrollTo(0, 0);
-    api.get(`/news/${id}`).then((r) => setN(r?.data ?? null)).catch(() => setErr(true));
+    const fallback = STATIC_NEWS.find((article) => article.id === id);
+    setN(fallback ?? null);
+    setErr(false);
+    api.get(`/news/${id}`).then((r) => {
+      if (r?.data) setN(r.data);
+      else if (!fallback) setErr(true);
+    }).catch(() => {
+      if (!fallback) setErr(true);
+    });
   }, [id]);
 
   if (err) return <main className="px-5 py-32 text-center text-[var(--mist)]" data-testid="article-not-found">404</main>;
