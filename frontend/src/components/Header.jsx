@@ -51,7 +51,7 @@ export const Header = () => {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-  const items = [["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/#classements", t.nav.standings], ["/#projets", t.projNav], ["/#mediatheque", t.nav.media], ["/actualites", t.seeAll + " · " + t.nav.news]].map(([href, label]) => [assetPath(href), label]);
+  const items = [["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/equipes-nationales/mauritanie-u-23/calendrier", "Mourabitounes U-23"], ["/#classements", t.nav.standings], ["/#projets", t.projNav], ["/#mediatheque", t.nav.media], ["/actualites", t.seeAll + " · " + t.nav.news]].map(([href, label]) => [assetPath(href), label]);
   return (
     <header className="sticky top-0 z-50" data-testid="site-header">
       <TopBar />
@@ -65,7 +65,7 @@ export const Header = () => {
             </div>
           </Link>
           <nav className="hidden items-center gap-7 lg:flex">
-            {items.slice(0, 5).map(([href, label]) => (
+            {items.slice(0, 6).map(([href, label]) => (
               <a key={href} href={href} className="group relative text-sm font-medium text-white/85 transition-colors hover:text-white" data-testid={`nav-${href.replace(/[^a-z]/g, "")}`}>
                 {label}
                 <span className="absolute -bottom-1 start-0 h-px w-0 bg-[var(--gold)] transition-[width] duration-300 group-hover:w-full" />
@@ -84,6 +84,7 @@ export const Header = () => {
             {items.map(([href, label]) => (
               <a key={href} href={href} onClick={() => setOpen(false)} className="block border-b border-white/5 py-3 font-display text-xl font-bold">{label}</a>
             ))}
+            <a href="https://www.ffrim.org/presse" target="_blank" rel="noreferrer" onClick={() => setOpen(false)} className="block border-b border-white/5 py-3 font-display text-xl font-bold">Presse</a>
             <div className="mt-4 flex gap-4 text-[var(--mist)]">
               {SOCIALS.map((s) => <a key={s.key} href={s.href} target="_blank" rel="noreferrer"><SocialIcon name={s.key} className="h-5 w-5" /></a>)}
             </div>

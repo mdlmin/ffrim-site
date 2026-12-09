@@ -11,6 +11,7 @@ import NewsList from "./pages/NewsList";
 import Article from "./pages/Article";
 import AdminLogin from "./pages/AdminLogin";
 import Admin from "./pages/Admin";
+import U23Calendar from "./pages/U23Calendar";
 
 const SmoothScroll = () => {
   const { pathname, hash } = useLocation();
@@ -43,6 +44,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/actualites" element={<NewsList />} />
           <Route path="/actualites/:id" element={<Article />} />
+          <Route path="/equipes-nationales/mauritanie-u-23/*" element={<U23Calendar />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin" element={<Admin />} />
         </Routes>

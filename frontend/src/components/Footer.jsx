@@ -3,7 +3,7 @@ import { MapPin } from "lucide-react";
 import { useLang } from "../lib/i18n";
 import { SOCIALS } from "../data/static";
 import { Crest, SocialIcon } from "./Brand";
-import { assetPath } from "../lib/assetPath";
+import { assetPath, imagePath } from "../lib/assetPath";
 
 export const Footer = () => {
   const { t } = useLang();
@@ -13,14 +13,27 @@ export const Footer = () => {
       <div className="mx-auto grid max-w-[1400px] gap-12 px-5 pb-10 pt-20 md:px-6 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <div className="flex items-center gap-4">
-            <Crest className="h-16 w-auto" />
+            <Crest className="h-20 w-auto" />
             <div className="font-display text-xl font-black leading-tight">{t.fed}</div>
           </div>
           <p className="mt-6 flex items-center gap-2 text-sm text-[var(--mist)]"><MapPin className="h-4 w-4" />{t.address}</p>
         </div>
         <div className="grid grid-cols-2 gap-8 lg:col-span-4">
-          {[["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/#classements", t.nav.standings], ["/#mediatheque", t.nav.media], ["/#dtn", t.nav.dtn], ["/#documents", t.nav.docs]].map(([h, l]) => (
+          {[["/#actualites", t.nav.news], ["/#matchs", t.nav.results], ["/equipes-nationales/mauritanie-u-23/calendrier", "Mourabitounes U-23"], ["/#classements", t.nav.standings], ["/#mediatheque", t.nav.media], ["/#dtn", t.nav.dtn], ["/#documents", t.nav.docs]].map(([h, l]) => (
             <a key={h} href={assetPath(h)} className="text-sm text-white/80 transition-colors hover:text-[var(--gold)]">{l}</a>
+          ))}
+          <a href="https://www.ffrim.org/presse" target="_blank" rel="noreferrer" className="text-sm text-white/80 transition-colors hover:text-[var(--gold)]">Presse & accréditations</a>
+        </div>
+        <div className="mx-auto flex max-w-[1400px] flex-wrap items-center justify-center gap-8 border-t border-white/10 px-5 py-8 md:px-6" aria-label="Institutions partenaires">
+          {[
+            { name: "Ministère de la Jeunesse et des Sports", logo: "mjs.png", href: "http://mjs.mr/fr/" },
+            { name: "FIFA", logo: "fifa.png", href: "https://fr.fifa.com/" },
+            { name: "CAF", logo: "caf.png", href: "https://www.cafonline.com/" },
+          ].map((partner) => (
+            <a key={partner.name} href={partner.href} target="_blank" rel="noreferrer" aria-label={partner.name}
+              className="flex h-14 min-w-24 items-center justify-center rounded border border-white/10 bg-white/[0.03] px-4 transition-opacity hover:opacity-80">
+              <img src={imagePath(`organizations/${partner.logo}`)} alt={partner.name} className="max-h-10 max-w-24 object-contain" />
+            </a>
           ))}
         </div>
         <div className="lg:col-span-3">

@@ -10,6 +10,8 @@ Site web multilingue dédié à l’actualité du football mauritanien, aux Mour
 - Actualités, médiathèque et projets de la FFRIM
 - Résultats de l’équipe nationale et de la Super D1 présentés séparément
 - Classement complet de la Super D1
+- Page Mourabitounes U-23 avec saisons, calendrier, résultats et groupe CAN
+- Accès presse FFRIM et liens vers le Ministère, la FIFA et la CAF
 - Interface d’administration reliée à une API
 
 ## Technologies
