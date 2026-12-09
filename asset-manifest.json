@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/ffrim-site/static/css/main.2c38495b.css",
-    "main.js": "/ffrim-site/static/js/main.73125f8a.js",
+    "main.js": "/ffrim-site/static/js/main.c7670f3c.js",
     "index.html": "/ffrim-site/index.html",
     "main.2c38495b.css.map": "/ffrim-site/static/css/main.2c38495b.css.map",
-    "main.73125f8a.js.map": "/ffrim-site/static/js/main.73125f8a.js.map"
+    "main.c7670f3c.js.map": "/ffrim-site/static/js/main.c7670f3c.js.map"
   },
   "entrypoints": [
     "static/css/main.2c38495b.css",
-    "static/js/main.73125f8a.js"
+    "static/js/main.c7670f3c.js"
   ]
 }
