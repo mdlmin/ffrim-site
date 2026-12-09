@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ffrim-site/static/css/main.481a22c8.css",
+    "main.js": "/ffrim-site/static/js/main.1ef0e7f4.js",
+    "index.html": "/ffrim-site/index.html",
+    "main.481a22c8.css.map": "/ffrim-site/static/css/main.481a22c8.css.map",
+    "main.1ef0e7f4.js.map": "/ffrim-site/static/js/main.1ef0e7f4.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.481a22c8.css",
+    "static/js/main.1ef0e7f4.js"
+  ]
+}
