@@ -59,9 +59,9 @@ const Card = ({ p, k }) => {
           <span className="font-display text-3xl font-black text-[var(--gold)] md:text-4xl" dir="ltr">{p.stat}</span>
         </div>
         <div className="mt-10">
-          <div className="text-xs font-semibold uppercase tracking-widest text-[var(--gold)]">{pick(p.tag)}</div>
-          <h3 className={`mt-2 font-display font-extrabold leading-tight ${p.big ? "text-3xl md:text-4xl" : "text-xl md:text-2xl"}`}>{pick(p.title)}</h3>
-          <p className="mt-3 max-w-xl text-sm leading-relaxed text-white/85">{pick(p.text)}</p>
+          <div className="text-sm font-semibold uppercase tracking-widest text-[var(--gold)]">{pick(p.tag)}</div>
+          <h3 className={`mt-2 font-display font-extrabold leading-tight ${p.big ? "text-4xl md:text-5xl" : "text-2xl md:text-3xl"}`}>{pick(p.title)}</h3>
+          <p className="mt-3 max-w-xl text-base leading-relaxed text-white/85 md:text-lg">{pick(p.text)}</p>
         </div>
       </div>
     </motion.article>
